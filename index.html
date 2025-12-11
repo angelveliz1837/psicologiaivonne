@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Psicología Clínica y Bienestar Emocional. Un espacio seguro para tu salud mental.">
+    <title>Espacio Calma | Psicología Clínica</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Espacio Calma</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                    <li><a href="#contacto" class="nav-link btn-contact">Contacto</a></li>
+                </ul>
+                <button class="mobile-menu-btn" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Recupera tu equilibrio <br><em>emocional</em></h1>
+                <p class="hero-subtitle">Un espacio seguro y profesional para acompañarte en tu proceso de crecimiento
+                    personal y bienestar.</p>
+                <div class="hero-buttons">
+                    <a href="#contacto" class="btn btn-primary">Reservar Cita</a>
+                    <a href="#servicios" class="btn btn-secondary">Conocer más</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1499209974431-2761387a1d18?q=80&w=1200&auto=format&fit=crop"
+                    alt="Espacio de calma y naturaleza" class="hero-img">
+            </div>
+        </section>
+
+        <section id="servicios" class="section services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Lo que ofrezco</span>
+                    <h2 class="section-title">Servicios Terapéuticos</h2>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">🌱</div>
+                        <h3>Terapia Individual</h3>
+                        <p>Espacio personal para abordar ansiedad, depresión, autoestima y gestión emocional.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">🤝</div>
+                        <h3>Terapia de Pareja</h3>
+                        <p>Herramientas para mejorar la comunicación, resolver conflictos y reconectar.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">🌟</div>
+                        <h3>Crecimiento Personal</h3>
+                        <p>Acompañamiento para el autoconocimiento y el desarrollo de tu potencial.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">👨‍👩‍👧‍👦</div>
+                        <h3>Terapia Familiar</h3>
+                        <p>Espacio para resolver conflictos y fortalecer los vínculos afectivos entre los miembros de la
+                            familia.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre-mi" class="section about">
+            <div class="container about-container">
+                <div class="about-text">
+                    <span class="eyebrow">Sobre mí</span>
+                    <h2 class="section-title">Tu bienestar es mi prioridad</h2>
+                    <p>Soy Especialista en Psicología Clínica com más de 10 años de experiencia. Mi enfoque integra la
+                        terapia cognitivo-conductual con técnicas de mindfulness para ofrecerte un tratamiento
+                        personalizado y efectivo.</p>
+                    <p>Creo firmemente en la capacidad de cada persona para transformar sus dificultades en
+                        oportunidades de crecimiento. Mi objetivo es brindarte las herramientas necesarias para que
+                        puedas construir la vida que deseas.</p>
+                    <a href="#contacto" class="btn btn-outline">Hablemos</a>
+                </div>
+                <div class="about-visual">
+                    <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=800&auto=format&fit=crop"
+                        alt="Psicóloga profesional" class="about-img">
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section contact">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2 class="section-title">Comienza tu proceso</h2>
+                    <p>Si sientes que es el momento de hacer un cambio, estoy aquí para escucharte. Escríbeme y
+                        agendemos una primera consulta.</p>
+                    <ul class="contact-details">
+                        <li>📍 Av. Reforma 123, Ciudad de México</li>
+                        <li>📧 contacto@espaciocalma.com</li>
+                        <li>📱 +52 55 1234 5678</li>
+                    </ul>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre</label>
+                        <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="tucorreo@ejemplo.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="4" required
+                            placeholder="¿En qué puedo ayudarte?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">Espacio Calma</div>
+            <p class="copyright">© 2024 Espacio Calma. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
